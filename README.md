@@ -2,7 +2,7 @@
 <img alt="I'm Using This Now, a Skyrim mod" src="docs/header.png">
 </p>
 
-Click a crafting station, ore vein or chopping block an NPC is using and it's yours on the first click: they step away and you get to work. No more "Someone else is using this." and a second click.
+Click a crafting station, ore vein or chopping block an NPC is already using. They step aside so you can get to work on the first click.
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/divider.png">
@@ -12,6 +12,7 @@ Click a crafting station, ore vein or chopping block an NPC is using and it's yo
 ## How it works
 
 - **One click.** Forge, workbench, grindstone, tanning rack, alchemy lab, enchanter: if an NPC is using it, they get up and the menu opens for you as soon as the station is free, usually within two to four seconds.
+- **No ore?** If a miner has reserved a vein but is still walking to it, you may sit down without getting any ore. Wait until the miner starts working, then click again.
 - **You say so.** Instead of "Someone else is using this." you see "I'm using this now. Get lost, Adrianne Avenicci." with whoever you just moved along.
 - **Busy NPCs keep their spot.** Anyone in a scene, a conversation or combat, or doing quest work, is left alone, and you get the game's usual message.
 - **Then life goes on.** When you leave, the NPC goes back to work, as they would in the base game.
